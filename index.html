@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+    <meta charset="UTF-8">
+    <title>Example Layout</title>
+    <style>
+        /* Qaabka guud ee bogga */
+        body { border: 5px solid rgb(66, 0, 128); padding: 10px; width: 800px; margin: auto; }
+
+        /* Qaybta sare (Header) */
+        .header { background-color: bisque; border: 3px solid rgb(84, 84, 3); text-align: center; padding: 20px; margin-bottom: 5px; }
+
+        /* Qaybta dhexe (Flexbox si loo safiiriyo tiirarka) */
+        .container { display: flex; gap: 5px; margin-bottom: 5px; }
+
+        /* Tiirka bidix (Menu) */
+        .sidebar { border: 2px solid black; width: 15%; padding: 5px; }
+
+        /* Qaybta dhexe (Content) */
+        .content { border: 2px solid rgb(206, 68, 133); width: 50%; padding: 10px; display: flex; align-items: center; }
+        .content img { width: 130px; height: 100px; margin-right: 10px; padding-bottom: 160px ; }
+
+        /* Miiska (Table) */
+        table { border: 2px solid brown; width: 35%; border-collapse: collapse; }
+        th, td { border: 1px solid black; padding: 5px; text-align: left; }
+
+        /* Qaybta hoose (Footer) */
+        .footer { border: 3px solid orange; text-align: center; padding: 10px; background-color: antiquewhite; }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>STUDENT OF Jamhuriya University</h1>
+    </div>
+
+    <div class="container">
+        <div class="sidebar">
+            <a href="#">Home</a> 
+            <a href="#">About</a>
+        </div>
+
+        <div class="content">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuXCJp0Uf5eCgYN41D__Rwrb1YO_TxmFPv-g&s">
+           
+           
+            <p>Jamhuriya University of Science and Technology (JUST) is a highly ranked private university located in Mogadishu,
+                 Somalia. It was started in 2011 by a group of Somali educators to give students a great local education.
+                  Today, the university has over 6,000 students and more than 3,000 graduates.
+                  🏛️ The CampusesThe university has three locations in Mogadishu.
+                   The Main Campus sits on Digfeer Street in the Hodan District.
+                    The other two campuses are located on Benadir Road.</p>
+        </div>
+
+        <table>
+            <tr><th>ST ID</th><th>ST Tel</th><th>ST Name</th></tr>
+            <tr><td>C6250...</td><td>612000000</td><td>NUURA ABDIKADIR MOHAMMED</td></tr>
+            <tr><td>C6250..</td><td>618000000</td><td>HAMDI RAGE HUSSAIN</td></tr>
+            <tr><td>C6250..</td><td>616000000</td><td>HANAN OSMAN ABDI</td></tr>
+            <tr><td>C6250..</td><td>619000000</td><td>FATIMA ABDULAHI HUSSAIN</td></tr>
+        </table>
+    </div>
+
+    <div class="footer">
+        <p>&copy; NURA ABDIKADIR MOHAMED</p>
+    </div>
+
+</body>
+</html>
